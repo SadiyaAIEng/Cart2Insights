@@ -60,33 +60,8 @@ Ecommerce & Retail Cart2Insights Project/
 
     
 
-Getting Started
-1. Clone the repository
-git clone https://github.com/<your-username>/<your-repository-name>.git
-cd "<your-repository-name>"
-2. Create and activate a virtual environment
-python -m venv .venv
-Windows:
-.venv\Scripts\activate
-macOS / Linux:
-source .venv/bin/activate
-3. Install dependencies
-Install the packages used by the application and analysis notebooks:
-pip install streamlit pandas numpy sqlalchemy psycopg2-binary matplotlib seaborn scipy statsmodels jupyter
-4. Set up PostgreSQL
-1. Install and start PostgreSQL.
-2. Create a database named Cart2Insights (or use another name and update the application configuration).
-3. Run the SQL notebook in Notebook/ to load the cleaned CSV data into PostgreSQL and create/verify the required tables and relationships.
-4. Confirm that the tables used by queries.py are available in the database.
-The dashboard expects these PostgreSQL tables: customers, orders, order_items, order_payments, order_reviews, products, sellers, product_category_translation, and geolocation.
-5. Configure the database connection
-Before running the dashboard, configure the database user, password, host, port, and database name in app.py to match your local PostgreSQL setup.
-
-
-6. Run the Streamlit dashboard
-From the project directory:
-streamlit run app.py
-Streamlit will print a local URL in the terminal. Open that URL in your browser to use the dashboard.
+Dashboard
+Six sections: Business Overview, Sales Analysis, Customer Analysis, Seller & Product Analysis, Delivery Analysis, Customer Experience. Sidebar filters (purchase date range and customer state) are applied inside the SQL queries, and every page ends with an insight computed from the data.
 
 
 Analysis Workflow
