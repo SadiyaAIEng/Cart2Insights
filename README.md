@@ -32,7 +32,7 @@ Technology Stack
 - Database connectivity: SQLAlchemy, psycopg2
 - Dashboard: Streamlit
 - Analysis and visualization: Matplotlib, Seaborn
-- Statistical analysis: SciPy, Statsmodels
+- Statistical analysis: Statsmodels
 - Development environment: Jupyter Notebook
 
 Repository Structure
@@ -40,7 +40,6 @@ Ecommerce & Retail Cart2Insights Project/
 ├── app.py
 ├── queries.py
 ├── SQL - Verifying Database.sql
-├── Dataset/                         # Source CSV files
 ├── Data/
 │   ├── raw/                         # Original Olist CSV files
 │   ├── Cleaned/                     # Cleaned CSV files
